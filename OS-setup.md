@@ -5,6 +5,7 @@ This is a list of modifications and steps taken to set up Raspbian correctly.
 - Compile OpenCV for Jessie
 - Install `picamera[array]` for Python
 - Install imutils for Python
+- Add empty file called `firstboot` at pi home directory
 
 ### Crontab
     @reboot python /home/pi/config_file_checker.py >/home/pi/filechecker.log 2>/home/pi/filechecker.err && python /home/pi/CameraServer/NaturewatchCameraServer.py >/home/pi/camserver.log 2>/home/pi/camserver.err &`
